@@ -1,0 +1,30 @@
+{
+  "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+
+  "database.hostname": "postgres",
+  "database.port": "5432",
+  "database.user": "debezium",
+  "database.password": "dbz",
+  "database.dbname": "EmployeeDB",
+
+  "topic.prefix": "employee",
+
+  "plugin.name": "pgoutput",
+
+  "slot.name": "debezium_slot",
+  "publication.name": "dbz_publication",
+
+  "table.include.list": "public.employees",
+
+  "snapshot.mode": "initial",
+
+  "include.schema.changes": "false",
+
+  "decimal.handling.mode": "string",
+
+  "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "key.converter.schemas.enable": "false",
+
+  "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "value.converter.schemas.enable": "false"
+}   

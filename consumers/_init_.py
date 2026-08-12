@@ -1,0 +1,1 @@
+from consumers.debezium_consumer import consume_messages
